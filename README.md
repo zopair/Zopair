@@ -3,12 +3,11 @@
 <div align="center">
 
 # Aly Hussein Zopair
+### AI Security Researcher | Cybersecurity Research | AI Agent Security | Verifiable AI Systems
 
-### AI Systems & Software Automation Engineer | Founder, Zubair Investment
+**Independent researcher and systems engineer focused on securing AI agents, verifiable execution, cryptographic evidence, cyber deception, and trustworthy automation.**
 
-**Designing, building, and validating practical AI systems, autonomous workflows, and software products.**
-
-[Engineering Portfolio](https://zopair.github.io/Zubair-Engineering-Lab/) · [Public Repositories](https://github.com/zopair?tab=repositories)
+[Research Portfolio](https://zopair.github.io/Zubair-Engineering-Lab/) · [Cybersecurity Projects](https://github.com/zopair?tab=repositories&q=security) · [All Repositories](https://github.com/zopair?tab=repositories)
 
 </div>
 
@@ -16,118 +15,163 @@
 
 ## About
 
-I work across AI-agent engineering, software architecture, workflow automation, full-stack applications, and applied security research. My project work covers the full engineering cycle: problem definition, system design, implementation, testing, documentation, and GitHub-native delivery.
+I am an independent AI and cybersecurity researcher and the founder of **Zubair Investment**. My primary research direction is **AI agent security**: understanding how autonomous systems use tools, cross trust boundaries, access resources, and produce evidence about their own actions.
 
-My approach is evidence-led and practical: prefer maintainable architecture, open-source technologies, cost-conscious infrastructure, bounded automation, and clear human approval boundaries.
+I build and evaluate practical research prototypes that make security claims testable. My work connects cybersecurity, cryptography, software architecture, and applied artificial intelligence, with particular attention to the difference between what a system reports, what an observer measures, and what the available evidence can actually establish.
 
-This profile highlights repositories I own or actively develop. **Forked repositories are not presented as original work or personal achievements.** Upstream authors retain credit for their code; my contributions are represented only where the repository history supports them.
+**Core research themes**
+- AI agent security, tool-use authorization, execution control, and trust boundaries.
+- Verifiable AI execution, signed receipts, cryptographic provenance, and offline evidence verification.
+- Cyber deception, synthetic honeypots and decoys, semantic lures, and behavioral telemetry.
+- Process containment, observation fidelity, evidence integrity, completeness, and claim sufficiency.
+- Security testing, reproducible experiments, threat analysis, and accountable AI systems.
 
-## Featured Engineering Projects
+I work from hypothesis to implementation, controlled testing, evidence review, and documented limitations. I distinguish implemented features from simulations, research hypotheses, and planned capabilities.
 
-The following six projects are the recommended profile highlights. Their order reflects portfolio breadth and current engineering focus, not a claim that every project is production-ready.
+## Cybersecurity & AI Security Research
 
-| Focus | Project | What it demonstrates | Verified project stage |
-|---|---|---|---|
-| Agent engineering | **[ZForge](https://github.com/zopair/ZForge)** · [Live UI](https://zopair.github.io/ZForge/) | Agent-assisted software workflows, task planning, specialist orchestration, bounded GitHub Actions execution, and verification. | Active PoC / MVP |
-| Autonomous systems | **[ENGINE](https://github.com/zopair/Engine-)** | GitHub-native agent and workflow orchestration, local GGUF inference, SQLite-backed state, and human-reviewed self-evolution. | Active PoC / MVP |
-| AI security research | **[Siren](https://github.com/zopair/Siren)** · [Research site](https://zopair.github.io/Siren/) | Defensive AI-agent security research, semantic lures, telemetry, containment orchestration, and causal evidence. | Research PoC; host enforcement requires a deployment-owned adapter |
-| Product automation | **[instinct-automation](https://github.com/zopair/instinct-automation)** | Digital-product manifests, KDP/Gumroad pipeline coordination, compliance preflight, listing drafts, and per-version owner approval. | Working control-flow PoC; publishing remains manual |
-| Media engineering | **[RelayMind Core](https://github.com/zopair/relaymind-core)** | Arabic/English short-video pipeline, local prompt enhancement, deterministic fallbacks, narration, captions, and FFmpeg rendering. | Functional PoC |
-| Engineering portfolio | **[Zubair Engineering Lab](https://github.com/zopair/Zubair-Engineering-Lab)** · [Portfolio site](https://zopair.github.io/Zubair-Engineering-Lab/) | Engineering case studies, prototypes, reusable work samples, technical documentation, and delivery evidence. | Portfolio and engineering workspace |
+### 1. AI Agent Security, Execution Evidence & Cryptographic Verification
 
-## Additional Projects
+**Research question:** How can an agent's tool interactions be recorded and independently verified without relying solely on a mutable application log or the agent's own report?
 
-### AI platforms, research, and automation
+**[AEGIS-Evidence](https://github.com/zopair/AEGIS-Evidence)** — a proof-of-concept evidence protocol for AI-agent tool calls. The project explores signed execution receipts, ECDSA P-256 signatures, hash-linked event histories, key rotation, optional RFC 3161 timestamp anchoring, and deterministic offline verification.
 
-| Project | Engineering focus | Scope and limitations |
+- [AEP v0.1 protocol specification](https://github.com/zopair/AEGIS-Evidence/blob/main/spec/AEP-v0.1.md)
+- [JSON receipt schema](https://github.com/zopair/AEGIS-Evidence/blob/main/schema/receipt.schema.json)
+- [Browser-based verifier](https://zopair.github.io/AEGIS-Evidence/)
+- [v0.3.1 release](https://github.com/zopair/AEGIS-Evidence/releases/tag/v0.3.1)
+
+**Skills demonstrated:** applied cryptography, digital signatures, hash chains, tamper detection, key lifecycle design, timestamp evidence, protocol specification, browser-native cryptography, and offline verification.
+
+**Evidence boundary:** cryptographic verification establishes the integrity and signer relationship of the records under the protocol's trust assumptions. It does not independently prove that every reported tool action occurred or that every real-world event was captured. AEP is evidence infrastructure and a PoC, not a certification.
+
+### 2. AI Agent Containment, Trust Boundaries & Evidence Engineering
+
+**Research question:** What can a controlled experiment prove about an agent's execution, and how do process boundaries, sensors, signing keys, and supervisor trust affect that proof?
+
+**[SENTINEL](https://github.com/zopair/SENTINEL)** — a cybersecurity research laboratory with two distinct tracks: controlled cyber-deception experiments and synthetic-agent process-containment/evidence-verification experiments.
+
+- [Source code, architecture, and documentation](https://github.com/zopair/SENTINEL)
+- [GitHub Actions and CI evidence](https://github.com/zopair/SENTINEL/actions)
+- [Implementation and review history](https://github.com/zopair/SENTINEL/pulls)
+
+**Research and engineering areas:** process containment experiments, authorization mediation, source identity, signed event provenance, hash-chained evidence, completeness checkpoints, observation fidelity, tamper testing, independent verdict reconstruction, and explicit trust-boundary analysis.
+
+**Skills demonstrated:** Python security engineering, process isolation experiments, Docker, Podman, Bubblewrap, Ed25519 signatures, SHA-256 evidence chains, strict JSONL schemas, independent verification, negative controls, reproducible test design, and CI-based validation.
+
+**Evidence boundary:** SENTINEL is a bounded research PoC, not a production security boundary or certification. Its conclusions are limited to declared sources, tested backends, and sensor coverage. It does not establish complete visibility into all agent activity. The supervisor remains an explicit trust dependency, and logical component separation must not be confused with independent OS processes or independent evidence collection.
+
+### 3. Defensive AI Agent Security, Semantic Lures & Prompt-Injection Research
+
+**[Siren](https://github.com/zopair/Siren)** — a defensive AI-agent security research PoC exploring semantic lures, a fixed acoustic canary, structured interaction telemetry, read-only Flask and MCP interfaces, containment-policy orchestration, counterfactual evidence, and deterministic simulation.
+
+- [Research documentation and project site](https://zopair.github.io/Siren/)
+- [Source code and CI workflows](https://github.com/zopair/Siren/actions)
+
+**Skills demonstrated:** AI security research, prompt-injection and untrusted-context experiments, semantic deception, canary design, MCP integration, event telemetry, controlled evaluation, and evidence-oriented analysis.
+
+**Evidence boundary:** the local simulation does not itself provide operating-system or network isolation. Real enforcement requires a deployment-owned enforcement adapter. The project studies controlled interactions; it is not a claim of universal prompt-injection prevention.
+
+### 4. Cyber Deception, Honeypot Concepts & Threat-Behavior Analysis
+
+**[TRAPVAULT-AI](https://github.com/zopair/TRAPVAULT-AI)** — a local banking and cryptocurrency deception-lab PoC using synthetic financial records, fictional crypto artefacts, controlled scenarios, event classification, session timelines, explainable cross-event correlation, risk findings, and evidence reports.
+
+- [Repository, scenarios, and tests](https://github.com/zopair/TRAPVAULT-AI)
+
+**Skills demonstrated:** cyber deception, synthetic honeypot design, financial and crypto threat scenarios, event correlation, session analysis, explainable rule-based detection, local evidence persistence, and defensive security testing.
+
+**Evidence boundary:** data and scenarios are synthetic. The service is loopback-only and is not a remotely reachable production honeypot. Findings demonstrate the behavior of configured rules, not attribution or detection of a live attacker.
+
+**[SecurityMatrix](https://github.com/zopair/security_matrix)** — a defensive cyber-deception MVP/reference implementation exploring a FastAPI gateway, explainable risk rules, synthetic decoy sandbox, structured security telemetry, and SOC-style monitoring.
+
+- [Source code and implementation notes](https://github.com/zopair/security_matrix)
+- [Security scanning and CI workflows](https://github.com/zopair/security_matrix/actions)
+
+**Skills demonstrated:** defensive security architecture, API security, rule-based risk analysis, deception routing, synthetic data boundaries, security automation, dependency auditing, static analysis, and CI-based security checks.
+
+**Evidence boundary:** this is an evolving MVP. Heuristic risk signals and dashboard events are not proof that traffic came from an AI agent or that a real attacker was identified or neutralized. Features must be assessed against the current code and tests before operational use.
+
+### 5. Agent Capability Governance & Open-Source Supply-Chain Intelligence
+
+**[ZOPAIR Global Agent Intelligence](https://github.com/zopair/ZOPAIR-Global-Agent-Intelligence)** — a working Python/SQLite MVP for discovering open-source software, evaluating repository quality and supply-chain signals, maintaining a provenance-aware capability registry, and creating specialized agents with explicit permissions.
+
+- Evaluates repository licensing, freshness, releases, issue pressure, OSV vulnerability advisories, OpenSSF Scorecard, deps.dev metadata, and project overlap.
+- Separates reusable local adapters from reference-only capabilities; external repositories are not installed or executed by the discovery workflow.
+- Defines explicit agent permissions and records discovery, evaluation, capability changes, and execution events.
+- [Architecture](https://github.com/zopair/ZOPAIR-Global-Agent-Intelligence/blob/main/docs/ARCHITECTURE.md) · [Test evidence](https://github.com/zopair/ZOPAIR-Global-Agent-Intelligence/blob/main/docs/TEST-EVIDENCE.md)
+
+**Skills demonstrated:** open-source supply-chain intelligence, vulnerability-advisory integration, license-aware repository evaluation, capability provenance, agent permission modeling, local-first orchestration, and audit logging.
+
+**Evidence boundary:** repository scores and external metadata are evaluation inputs, not a formal security certification or proof that a dependency is vulnerability-free. The Telegram live connection requires user-provided credentials; the included scheduled workflow is not an always-on service.
+
+## Detailed Technical Expertise
+
+| Expertise area | Methods and technologies | Project evidence |
 |---|---|---|
-| **[Zubair AI Army](https://github.com/zopair/Zubair_AI_Army)** | AI product experiments and bounded repository-operations automation. | PoC / MVP; implemented worker scope is separated from planned tracks. |
-| **[Sovereign AI Arsenal](https://github.com/zopair/Sovereign-AI-Arsenal)** | Open-source repository discovery, technical evaluation, trend intelligence, and semantic search. | PoC / MVP; deployment dependencies and boundaries are documented in the repository. |
-| **[WAKEEL](https://github.com/zopair/WAKEEL)** | TradeTech sandbox concept for digital export-marketing workflows. | Concept and prototype; not a launched commercial export platform. |
+| AI agent security | Tool-use boundaries, authorization mediation, agent activity evidence, untrusted-context research | [SENTINEL](https://github.com/zopair/SENTINEL) · [Siren](https://github.com/zopair/Siren) |
+| Applied cryptography | ECDSA P-256, Ed25519, SHA-256, hash chains, signed receipts, key rotation | [AEGIS-Evidence](https://github.com/zopair/AEGIS-Evidence) · [SENTINEL](https://github.com/zopair/SENTINEL) |
+| Digital evidence engineering | Provenance, strict schemas, tamper detection, offline verification, completeness and claim boundaries | [AEGIS-Evidence](https://github.com/zopair/AEGIS-Evidence) · [SENTINEL](https://github.com/zopair/SENTINEL) |
+| Process containment research | Linux process boundaries, Bubblewrap, rootless Podman, Docker, supervisor-mediated execution | [SENTINEL](https://github.com/zopair/SENTINEL) |
+| Cyber deception | Synthetic decoys, semantic lures, acoustic canaries, controlled deception scenarios | [Siren](https://github.com/zopair/Siren) · [TRAPVAULT-AI](https://github.com/zopair/TRAPVAULT-AI) · [SecurityMatrix](https://github.com/zopair/security_matrix) |
+| Threat behavior analysis | Structured telemetry, event timelines, session correlation, explainable risk rules, negative controls | [TRAPVAULT-AI](https://github.com/zopair/TRAPVAULT-AI) · [SecurityMatrix](https://github.com/zopair/security_matrix) |
+| Security testing & assurance | Regression tests, tamper cases, reproducible experiments, CI workflows, static and dependency analysis | [SENTINEL CI](https://github.com/zopair/SENTINEL/actions) · [SecurityMatrix CI](https://github.com/zopair/security_matrix/actions) |
+| AI systems engineering | Agent orchestration, workflow automation, local-first tooling, bounded execution, human review | [ZForge](https://github.com/zopair/ZForge) · [Sovereign AI Arsenal](https://github.com/zopair/Sovereign-AI-Arsenal) |
 
-### Browser products and applied prototypes
+## AI Systems & Software Engineering
 
-| Project | Engineering focus | Scope and limitations |
+Cybersecurity is my primary focus. I also build AI-enabled software, automation platforms, and browser-native products that support applied research and practical engineering.
+
+| Area | Selected project | Scope |
 |---|---|---|
-| **[ARAGON](https://github.com/zopair/ARAGON-)** · [Live app](https://zopair.github.io/ARAGON-/) | Arabic-first browser utilities for JSON, Base64, word counting, and password generation. | Static browser app; current tools process inputs locally. |
-| **[InWork](https://github.com/zopair/inwork)** · [Live preview](https://zopair.github.io/inwork/) | Arabic-first discovery prototype for flexible, remote, home-based, and local work opportunities. | Beta / PoC using demo data; not a live job feed or production marketplace. |
-| **[AgentProof](https://github.com/zopair/Zopair/tree/main/agentproof)** | Browser-local source-code diagnostics, findings reports, and paid diagnosis verification. | Diagnosis-only; heuristic checks, not a full SAST or security certification. |
-| **[EasyHub](https://github.com/zopair/EasyHub-)** · [Live app](https://zopair.github.io/EasyHub-/) | Browser-based discovery of open-source repositories through GitHub search. | Static application; does not install or execute discovered code. |
-| **[InWork POC](https://github.com/zopair/inwork-poc)** · [Preview](https://zopair.github.io/inwork-poc/) | Early mobile-oriented prototype for technical-services marketplace workflows. | Interactive simulation; sample profiles, payments, and tracking are not live transactions. |
-| **[NexaPay](https://github.com/zopair/NexaPay-Nexa-Next-Generation-Pay)** | Arabic-first concept UI for international freelance balances and EGP/USD conversion flows. | Static financial interface concept; values are fictional and transfers are simulated. |
-| **[CarExit Platform](https://github.com/zopair/-CarExit-Platform)** | Local vehicle-cost calculator and marketplace concept. | Browser/local-storage prototype; no backend, accounts, or lender integration. |
+| Agent engineering | [ZForge](https://github.com/zopair/ZForge) · [Live interface](https://zopair.github.io/ZForge/) | Agent-assisted engineering workflows, task planning, specialist orchestration, bounded execution, and result verification. |
+| Repository intelligence | [Sovereign AI Arsenal](https://github.com/zopair/Sovereign-AI-Arsenal) | Repository discovery, technical evaluation, classification, trend analysis, semantic search, and optional provider-neutral LLM routing. |
+| Workflow automation | [instinct-automation](https://github.com/zopair/instinct-automation) | Product manifests, compliance preflight, workflow coordination, and owner approval boundaries. |
+| Engineering portfolio | [Zubair Engineering Lab](https://github.com/zopair/Zubair-Engineering-Lab) · [Portfolio site](https://zopair.github.io/Zubair-Engineering-Lab/) | Engineering case studies, prototypes, reusable work samples, and technical documentation. |
+| Browser-native tools | [ARAGON](https://github.com/zopair/ARAGON-) · [EasyHub](https://github.com/zopair/EasyHub-) | Static browser applications and client-side utilities. |
 
-### Publishing and digital products
+## Research Methods & Engineering Practices
 
-| Project | Engineering focus | Scope and limitations |
-|---|---|---|
-| **[Amazon KDP Engine](https://github.com/zopair/Amazon)** | Original children's coloring-book production tooling and PDF quality checks. | Production tooling PoC; publishing remains manual and owner-controlled. |
-| **[The Happy Little Train](https://github.com/zopair/Amazon-work-)** | Bilingual Arabic/English 24-page children's paperback production and validation pipeline. | Build pipeline PoC; KDP acceptance and publication require human review. |
+- Define a testable research question and explicit scope before implementation.
+- Separate independent variables, controls, observed outcomes, and interpretation.
+- Prefer deterministic scenarios, reproducible seeds, and inspectable artifacts.
+- Validate security claims with negative controls, tamper cases, and regression tests.
+- Distinguish authorization, attempted action, execution, and independently observed effect.
+- Record provenance and trust dependencies instead of treating logs as self-authenticating.
+- Report null results, uncertainty, and coverage gaps instead of overstating success.
+- Keep prototypes, simulations, and production controls clearly distinguished.
 
-Repositories that are empty, skeleton-only, private reference libraries, or documentation placeholders are intentionally not promoted as finished products. Their README files state their current status.
+**Technology areas represented across the repositories:** Python, JavaScript, Node.js, Web Crypto, SQLite, Flask, FastAPI, MCP, Linux process controls, Docker, Podman, Bubblewrap, GitHub Actions, GitHub Pages, pytest, Playwright, and FFmpeg. Exact versions and dependencies are repository-specific.
 
-## Core Engineering Areas
+## Open-Source, Authorship & Research Integrity
 
-- **AI Agent Systems:** planning, orchestration, tool-use workflows, local inference, bounded execution, and human approval.
-- **Software Architecture:** modular design, maintainability, integration boundaries, and implementation trade-offs.
-- **Automation & DevOps:** GitHub Actions, CI workflows, repository automation, artifact delivery, and static deployment.
-- **Full-Stack & Browser Products:** responsive web interfaces, browser-local processing, and progressive web application concepts.
-- **Applied AI Security:** defensive testing, trust boundaries, telemetry, and evidence-oriented evaluation.
-- **Media & Document Pipelines:** Python automation, PDF generation and validation, narration, subtitles, and FFmpeg rendering.
-- **Verification & Technical Communication:** unit tests, browser smoke tests, regression checks, reproducible demos, and precise project documentation.
+Each repository has its own license and contribution history. Reuse rights are determined by the license actually published for that repository and version. Third-party libraries, assets, models, datasets, and contributor-owned work remain subject to their respective terms.
 
-## Technologies Across My Repositories
-
-Python · JavaScript · HTML5 · CSS3 · Node.js · SQLite · Flask · FastAPI · Cloudflare Workers · GitHub Actions · GitHub Pages · Playwright · pytest · llama.cpp · GGUF · FFmpeg · REST APIs
-
-This is a cross-project index, not a claim that every technology is used in every repository. Exact versions, dependencies, setup steps, tests, and limitations are documented in each project's README.
-
-## Engineering Principles
-
-1. Solve the actual problem before adding technology.
-2. Prefer the smallest architecture that works and can be maintained.
-3. Build and verify functionality in small, reviewable increments.
-4. Separate implemented capabilities from plans, simulations, and external dependencies.
-5. Keep automation bounded and require owner approval for consequential actions.
-6. Attribute upstream work accurately; never present a fork as original authorship.
-7. Favor open-source, cost-conscious, and GitHub-native delivery.
+I aim to keep authorship, provenance, and technical claims transparent:
+1. Credit upstream authors and distinguish original work from forks and external dependencies.
+2. Do not infer ownership solely from repository visibility or account ownership.
+3. Preserve the applicable license notices and third-party terms.
+4. Separate demonstrated capabilities from design goals and future work.
+5. Make research limitations and evidence boundaries visible.
 
 ## Background
 
-- **Role:** Founder, Zubair Investment
-- **Academic background:** Master's degree in Mathematics; doctoral studies
-- **Languages:** Arabic and English
-- **Professional interests:** AI systems, software architecture, automation, web products, and applied security research
+- **Professional role:** Founder, Zubair Investment.
+- **Academic background:** Master's degree in Mathematics; doctoral studies.
+- **Languages:** Arabic and English.
+- **Research interests:** Artificial intelligence, cybersecurity, AI-agent security, cryptographic evidence, cyber deception, software architecture, and trustworthy automation.
 
 ## بالعربية
 
-أنا علي حسين زبير، مؤسس شركة الزبير للاستثمار. أعمل على تصميم وتطوير أنظمة الذكاء الاصطناعي ووكلاء المهام، وهندسة البرمجيات، والأتمتة، وتطبيقات الويب، وأدوات إنتاج المحتوى والمنتجات الرقمية.
+أنا علي حسين زبير، باحث مستقل في الذكاء الاصطناعي والأمن السيبراني، ومؤسس شركة الزبير للاستثمار. أركز بصورة أساسية على أمن وكلاء الذكاء الاصطناعي، وحدود الثقة والتحكم في تنفيذ الأدوات، وإثبات سلامة سجلات التنفيذ، والتشفير والتوقيعات الرقمية، والخداع السيبراني وتحليل السلوك في البيئات الاصطناعية.
 
-يمتد عملي من تحليل المشكلة وتصميم المعمارية إلى التنفيذ والاختبار والتوثيق، مع تفضيل الحلول مفتوحة المصدر، والتكلفة التشغيلية المنخفضة، والأنظمة القابلة للصيانة، وحدود التشغيل والموافقة الواضحة.
+أطوّر نماذج بحثية قابلة للفحص والاختبار وإعادة التشغيل، وأربط كل مجال خبرة بمشروعات وأدلة تنفيذية. أميز بين ما أثبتته الشيفرة والاختبارات فعليًا، وما يمثل محاكاة أو فرضية أو هدفًا مستقبليًا، مع توضيح القيود وحدود الرصد والثقة.
 
-تعرض هذه الصفحة مشروعات أمتلكها أو أشارك فعليًا في تطويرها، مع توضيح حالة كل مشروع وحدود التنفيذ. لا أحتسب المستودعات المفروكة (Forks) ضمن أعمالي الأصلية، ولا أنسب لنفسي ملكية أو تأليف مشروعات الآخرين. وتظل حقوق الكود الأصلي محفوظة لأصحابه، ولا تُنسب أي مساهمة خارجية إليّ إلا بقدر ما يثبته سجل المستودع.
-
-**أبرز مجالات ومشروعات العمل:** هندسة وكلاء الذكاء الاصطناعي، ومحرك ENGINE، ومنصة ZForge، وأبحاث Siren الأمنية، وأتمتة المنتجات الرقمية عبر instinct-automation، ومحرك الفيديو العربي والإنجليزي RelayMind Core، إلى جانب مشروعات الويب مثل ARAGON وInWork وAgentProof، وأدوات إنتاج الكتب والمنتجات الرقمية.
-
-أوضح دائمًا الفرق بين المنتج المنفذ والنموذج الأولي والمحاكاة والخطة المستقبلية. وجود المشروع في GitHub لا يعني أنه مكتمل أو مطروح تجاريًا أو معتمد أمنيًا أو ماليًا.
-
-## Automated Demo Verification
-
-The repository includes a dependency-free Node.js check for the public GitHub Pages demos linked above. The check runs on relevant pull requests, pushes to `main`, and manual dispatch. It verifies HTTPS reachability and HTTP success; it does not certify application functionality, accessibility, or visual correctness.
-
-Run locally with Node.js 22 or later:
-
-```bash
-node --test scripts/check-demo-links.test.mjs
-node scripts/check-demo-links.mjs
-```
-
-The first workflow run provides the initial live availability report. A successful HTTP response is not a substitute for browser-based end-to-end testing.
+**أبرز المشروعات:** [SENTINEL](https://github.com/zopair/SENTINEL) · [AEGIS-Evidence](https://github.com/zopair/AEGIS-Evidence) · [Siren](https://github.com/zopair/Siren) · [TRAPVAULT-AI](https://github.com/zopair/TRAPVAULT-AI) · [SecurityMatrix](https://github.com/zopair/security_matrix).
 
 ---
 
 <div align="center">
 
-**Design with rigor. Build with purpose. Verify with evidence.**
+**Research with rigor. Build with purpose. Verify with evidence.**
 
 </div>
