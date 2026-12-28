@@ -91,6 +91,19 @@ I work from hypothesis to implementation, controlled testing, evidence review, a
 
 **Evidence boundary:** this is an evolving MVP. Heuristic risk signals and dashboard events are not proof that traffic came from an AI agent or that a real attacker was identified or neutralized. Features must be assessed against the current code and tests before operational use.
 
+### 5. Agent Capability Governance & Open-Source Supply-Chain Intelligence
+
+**[ZOPAIR Global Agent Intelligence](https://github.com/zopair/ZOPAIR-Global-Agent-Intelligence)** — a working Python/SQLite MVP for discovering open-source software, evaluating repository quality and supply-chain signals, maintaining a provenance-aware capability registry, and creating specialized agents with explicit permissions.
+
+- Evaluates repository licensing, freshness, releases, issue pressure, OSV vulnerability advisories, OpenSSF Scorecard, deps.dev metadata, and project overlap.
+- Separates reusable local adapters from reference-only capabilities; external repositories are not installed or executed by the discovery workflow.
+- Defines explicit agent permissions and records discovery, evaluation, capability changes, and execution events.
+- [Architecture](https://github.com/zopair/ZOPAIR-Global-Agent-Intelligence/blob/main/docs/ARCHITECTURE.md) · [Test evidence](https://github.com/zopair/ZOPAIR-Global-Agent-Intelligence/blob/main/docs/TEST-EVIDENCE.md)
+
+**Skills demonstrated:** open-source supply-chain intelligence, vulnerability-advisory integration, license-aware repository evaluation, capability provenance, agent permission modeling, local-first orchestration, and audit logging.
+
+**Evidence boundary:** repository scores and external metadata are evaluation inputs, not a formal security certification or proof that a dependency is vulnerability-free. The Telegram live connection requires user-provided credentials; the included scheduled workflow is not an always-on service.
+
 ## Detailed Technical Expertise
 
 | Expertise area | Methods and technologies | Project evidence |
